@@ -1,2 +1,2 @@
-Welcome to the Repo-06 wiki!
-_Name_
+|Name|Age|Couse|
+|---|----|-----|
