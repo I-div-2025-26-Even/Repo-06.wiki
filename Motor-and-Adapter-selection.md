@@ -121,7 +121,7 @@ Motor Torque:
 
 3 kg-cm = 294 N-mm
 
-Since 294 N-mm > 209 N-mm, the motor is suitable.
+30rpm dc motor is suitable.
 
 ---
 
@@ -234,23 +234,27 @@ Motor Torque:
 
 For improved reliability and future loading:
 
-**Recommended:** NEMA 17 Geared Stepper Motor (≥ 7 kg-cm torque)
-
+10rpm Dc motor
 ---
+
 
 ## Final Motor Selection
 
 | Component | Required Torque | Selected Motor |
 |------------|----------------|----------------|
 | Conveyor System | 209 N-mm | 12V DC Geared Motor (30 RPM, 3 kg-cm) |
-| Rotating Platform | 665 N-mm | NEMA 17 Stepper Motor (7 kg-cm Recommended) |
+| Rotating Platform | 665 N-mm |  10 rpm Dc motor |
 
 ## Prototype Images
 
 ### Conveyor System
 
-![Conveyor System](images/conveyor.jpg)
+<img width="812" height="557" alt="image" src="https://github.com/user-attachments/assets/cfebdccb-a13d-4534-b38b-9feb1be8e162" />
+
 
 ### Rotating Platform
 
-![Rotating Platform](images/rotating_platform.jpg)
+<img width="1080" height="1219" alt="image" src="https://github.com/user-attachments/assets/4b998658-d7bb-4cbe-a7d8-56092563fc19" />
+
+
+
