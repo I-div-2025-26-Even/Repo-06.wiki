@@ -36,7 +36,7 @@ m = 0.422 kg
 #### Rollers
 
 - Length = 360 mm = 0.36 m
-- Diameter = 100 mm = 0.10 m
+- Diameter = 26 mm = 0.026 m
 - Radius = 0.05 m
 
 Volume of one roller:
