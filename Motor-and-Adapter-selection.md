@@ -47,7 +47,7 @@ V = 3.14 × (0.05)² × 0.36
 
 V = 0.002826 m³
 
-Assuming hollow PVC roller:
+Assuming Nylon rod:
 
 Mass of one roller = 0.5 kg
 
@@ -224,7 +224,7 @@ Required Torque = **665 N-mm**
 
 Selected Motor:
 
-- NEMA 17 Stepper Motor
+10rpm Dc motor
 - Torque = 4.8 kg-cm
 - Current Rating = 2.5 A
 
@@ -238,12 +238,7 @@ For improved reliability and future loading:
 ---
 
 
-## Final Motor Selection
 
-| Component | Required Torque | Selected Motor |
-|------------|----------------|----------------|
-| Conveyor System | 209 N-mm | 12V DC Geared Motor (30 RPM, 3 kg-cm) |
-| Rotating Platform | 665 N-mm |  10 rpm Dc motor |
 
 ## Prototype Images
 
